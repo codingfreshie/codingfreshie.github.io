@@ -30,7 +30,7 @@
       "repository_url": "https://github.com/codingfreshie/cold_mailing_agent",
       "demo_url": null,
       "image": null,
-      "status": "active",
+      "status": "archived",
       "created_at": "2025-07-15",
       "last_updated": "2025-07-15",
       "last_analyzed_commit": "c7ccb9dc7d4fa045b0b599fc8b518501197b872d",
@@ -430,7 +430,7 @@
       "repository_url": "https://github.com/codingfreshie/PS_1_Backend",
       "demo_url": null,
       "image": null,
-      "status": "active",
+      "status": "archived",
       "created_at": "2025-07-10",
       "last_updated": "2025-07-14",
       "last_analyzed_commit": "8f7695381bbd3ec6673f1a088b2deaf6fe22c105",
@@ -481,7 +481,7 @@
       "repository_url": "https://github.com/codingfreshie/dvm1",
       "demo_url": null,
       "image": null,
-      "status": "active",
+      "status": "archived",
       "created_at": "2023-11-19",
       "last_updated": "2023-11-19",
       "last_analyzed_commit": "506993c282a560244177abfb016ad6f25a17c5f0",
@@ -527,7 +527,7 @@
       "repository_url": "https://github.com/codingfreshie/dvm2",
       "demo_url": null,
       "image": null,
-      "status": "active",
+      "status": "archived",
       "created_at": "2023-11-19",
       "last_updated": "2023-11-19",
       "last_analyzed_commit": "f824b8507538919ca46aac83c3b96f7007dd22d1",
@@ -573,7 +573,7 @@
       "repository_url": "https://github.com/codingfreshie/dvm-task2",
       "demo_url": null,
       "image": null,
-      "status": "active",
+      "status": "archived",
       "created_at": "2023-11-28",
       "last_updated": "2023-11-28",
       "last_analyzed_commit": "d5e1641f25528f6d978f771f78cf6fc1fc5cb4da",
@@ -744,7 +744,7 @@
       "repository_url": "https://github.com/codingfreshie/dvm_round2",
       "demo_url": null,
       "image": null,
-      "status": "active",
+      "status": "archived",
       "created_at": "2024-04-13",
       "last_updated": "2024-04-13",
       "last_analyzed_commit": "ba366de348428706dcd47d9e8a5d5eb86096307e",
@@ -847,7 +847,7 @@
       "repository_url": "https://github.com/codingfreshie/web_clone",
       "demo_url": null,
       "image": null,
-      "status": "active",
+      "status": "archived",
       "created_at": "2024-07-02",
       "last_updated": "2024-07-02",
       "last_analyzed_commit": "00818600398b95f34644fba05933b55d00322521",
@@ -1148,7 +1148,7 @@
       "repository_url": "https://github.com/codingfreshie/team_bits1",
       "demo_url": null,
       "image": null,
-      "status": "active",
+      "status": "archived",
       "created_at": "2025-02-06",
       "last_updated": "2025-02-06",
       "last_analyzed_commit": "d741e27d430ea5065e91e6573e33cdc5ffa8ecba",
@@ -1260,6 +1260,450 @@
         "Develop automation pipelines",
         "Integrate performance and security features"
       ]
+    },
+    {
+      "id": "ps-1-fullstack",
+      "repository_id": 1433025748,
+      "name": "PS-1 Fullstack Project",
+      "description": "A full-stack mobile application designed for health service management, featuring a React Native frontend and a .NET backend.",
+      "overview": "This project provides a comprehensive system for managing health-related activities, user profiles, and reporting. It includes a mobile client for user interaction and a server-side API for data processing and database management.",
+      "features": [
+        "User authentication flow including registration, login, and password recovery via OTP verification",
+        "Dashboard for managing health activities, claim reports, and team details",
+        "RESTful API backend built with .NET and Entity Framework Core",
+        "Persistent user session management using AsyncStorage"
+      ],
+      "primary_category": "software-engineering",
+      "tags": [
+        "Mobile App",
+        "Health Tech",
+        "Authentication"
+      ],
+      "tech_stack": [
+        "React Native",
+        "Expo",
+        "JavaScript",
+        "C#",
+        ".NET",
+        "Entity Framework Core",
+        "SQL Server"
+      ],
+      "repository_url": "https://github.com/codingfreshie/ps-1-fullstack",
+      "demo_url": null,
+      "image": null,
+      "status": "active",
+      "created_at": "2026-10-25",
+      "last_updated": "2026-10-25",
+      "last_analyzed_commit": "045980edecc500abf9083779247de655dcb8c026",
+      "confidence": 0.9,
+      "needs_review": true,
+      "evidence": [
+        {
+          "claim": "User authentication flow including registration, login, and password recovery via OTP verification",
+          "source": "PS-1-DGRC-Frontend-main/App.js"
+        },
+        {
+          "claim": "Dashboard for managing health activities, claim reports, and team details",
+          "source": "PS-1-DGRC-Frontend-main/App.js"
+        },
+        {
+          "claim": "RESTful API backend built with .NET and Entity Framework Core",
+          "source": "PS-1-DGRC-Backend-main/Program.cs"
+        },
+        {
+          "claim": "Persistent user session management using AsyncStorage",
+          "source": "PS-1-DGRC-Frontend-main/App.js"
+        }
+      ],
+      "updates": [],
+      "development_status": "complete"
+    },
+    {
+      "id": "wisprflowhackathon",
+      "repository_id": 1441085132,
+      "name": "Meeting Sync Agent",
+      "description": "An autonomous AI agent that processes meeting transcripts to capture decisions, resolve cross-meeting contradictions, and sync deliverables to project management tools.",
+      "overview": "The Meeting Sync Agent is a Chrome Extension and Node.js backend designed to bridge the gap between spoken meeting transcripts and task execution. It features a persistent memory engine that tracks decisions across meetings, identifies contradictions, and provides a secure interface to push action items to platforms like Linear, Jira, and Asana.",
+      "features": [
+        "Chrome Extension (Manifest V3) with a React and Tailwind CSS dashboard for managing meeting data.",
+        "Secure Node.js backend proxy that handles LLM API keys to prevent frontend exposure.",
+        "Conflict detection engine that flags contradictions between new meeting transcripts and historical decisions.",
+        "Interactive review and push interface for assigning tasks and syncing them to external trackers.",
+        "Automated generation of 24-hour reminder previews for Slack and email.",
+        "Meeting efficiency scoring and Markdown report generation."
+      ],
+      "primary_category": "ai-llm",
+      "tags": [
+        "Productivity",
+        "Automation",
+        "Voice-to-Task",
+        "Chrome Extension"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Express",
+        "Tailwind CSS",
+        "Vite",
+        "Google Gemini",
+        "OpenAI"
+      ],
+      "repository_url": "https://github.com/codingfreshie/wisprflowhackathon",
+      "demo_url": null,
+      "image": null,
+      "status": "active",
+      "created_at": "2026-10-31",
+      "last_updated": "2026-10-31",
+      "last_analyzed_commit": "9d68d48451dbb266f7c0395f5ab4c98c16974050",
+      "confidence": 0.9,
+      "needs_review": false,
+      "evidence": [
+        {
+          "claim": "Chrome Extension (Manifest V3) with a React and Tailwind CSS dashboard for managing meeting data.",
+          "source": "client/public/manifest.json"
+        },
+        {
+          "claim": "Secure Node.js backend proxy that handles LLM API keys to prevent frontend exposure.",
+          "source": "server/src/server.js"
+        },
+        {
+          "claim": "Conflict detection engine that flags contradictions between new meeting transcripts and historical decisions.",
+          "source": "server/src/conflictEngine.js"
+        },
+        {
+          "claim": "Interactive review and push interface for assigning tasks and syncing them to external trackers.",
+          "source": "client/src/components/ReviewPushModal.jsx"
+        },
+        {
+          "claim": "Automated generation of 24-hour reminder previews for Slack and email.",
+          "source": "server/src/server.js"
+        },
+        {
+          "claim": "Meeting efficiency scoring and Markdown report generation.",
+          "source": "server/src/reports.js"
+        }
+      ],
+      "updates": [],
+      "development_status": "complete",
+      "planned": [
+        "Integration with additional project management tools beyond Linear, Jira, and Asana",
+        "Enhanced natural language processing for complex speaker turn-taking"
+      ]
+    },
+    {
+      "id": "cloud-security-ingester",
+      "repository_id": 1461519332,
+      "name": "Cloud Security Ingester",
+      "description": "A distributed cloud security monitoring system featuring a three-phase commit (3PC) protocol for reliable event processing across microservices.",
+      "overview": "This project implements a cloud-native security monitoring pipeline consisting of eight microservices. It utilizes Kafka for event streaming, DynamoDB for storage, and a custom three-phase commit (3PC) implementation to ensure consistency across distributed services like the Event Store and Incident Management.",
+      "features": [
+        "Implements a three-phase commit (3PC) protocol for distributed transaction management between services.",
+        "Provides a local development environment using Docker Compose with Kafka, Postgres, DynamoDB, and S3 emulators.",
+        "Includes infrastructure-as-code definitions for Google Cloud and AWS resources using Terraform.",
+        "Automates deployment and configuration management using ArgoCD and Kustomize.",
+        "Supports end-to-end integration testing for the core service pipeline."
+      ],
+      "primary_category": "software-engineering",
+      "tags": [
+        "Distributed Systems",
+        "Microservices",
+        "Event-Driven Architecture",
+        "3PC",
+        "Infrastructure as Code"
+      ],
+      "tech_stack": [
+        "Node.js",
+        "JavaScript",
+        "Java",
+        "Kafka",
+        "Terraform",
+        "Docker",
+        "ArgoCD",
+        "DynamoDB",
+        "gRPC",
+        "Fastify"
+      ],
+      "repository_url": "https://github.com/codingfreshie/Cloud-Security-Ingester",
+      "demo_url": null,
+      "image": null,
+      "status": "active",
+      "created_at": "2026-11-17",
+      "last_updated": "2026-11-17",
+      "last_analyzed_commit": "8963af24e555e7307949c47ed556e69549a2cc02",
+      "confidence": 0.9,
+      "needs_review": true,
+      "evidence": [
+        {
+          "claim": "Implements a three-phase commit (3PC) protocol for distributed transaction management between services.",
+          "source": "docs/design/core-services.md"
+        },
+        {
+          "claim": "Provides a local development environment using Docker Compose with Kafka, Postgres, DynamoDB, and S3 emulators.",
+          "source": "docker-compose.yml"
+        },
+        {
+          "claim": "Includes infrastructure-as-code definitions for Google Cloud and AWS resources using Terraform.",
+          "source": "infra/terraform/README.md"
+        },
+        {
+          "claim": "Automates deployment and configuration management using ArgoCD and Kustomize.",
+          "source": "gitops/argocd/correlation-engine.yaml"
+        },
+        {
+          "claim": "Supports end-to-end integration testing for the core service pipeline.",
+          "source": "test/e2e/pipeline.test.js"
+        }
+      ],
+      "updates": [],
+      "development_status": "complete",
+      "planned": [
+        "Address known limits in P2-2 as documented in review fixes."
+      ]
+    },
+    {
+      "id": "codingfreshie",
+      "repository_id": 1465362771,
+      "name": "codingfreshie",
+      "description": "A personal profile repository showcasing academic and technical projects in compilers, quantitative finance, and LLM applications.",
+      "overview": "This repository serves as a central hub for a computer science student's portfolio, highlighting various projects ranging from low-level compiler construction to financial backtesting and AI-driven code analysis.",
+      "features": [
+        "Implemented a C++ backtester for cash-and-carry arbitrage between the S&P 500 and E-mini futures using the cost-of-carry model.",
+        "Developed a compiler construction project in C, featuring a lexer, parser, and driver with custom test cases."
+      ],
+      "primary_category": "other",
+      "tags": [
+        "Compilers",
+        "Quantitative Finance",
+        "Algorithmic Trading",
+        "Portfolio"
+      ],
+      "tech_stack": [
+        "Python",
+        "JavaScript",
+        "Neo4j",
+        "LangChain",
+        "CMake",
+        "Git"
+      ],
+      "repository_url": "https://github.com/codingfreshie/codingfreshie",
+      "demo_url": null,
+      "image": null,
+      "status": "active",
+      "created_at": "2026-11-20",
+      "last_updated": "2026-11-20",
+      "last_analyzed_commit": "3c76963a601cecc9d54d2b443cf11f022010c78c",
+      "confidence": 0.3,
+      "needs_review": true,
+      "evidence": [
+        {
+          "claim": "Implemented a C++ backtester for cash-and-carry arbitrage between the S&P 500 and E-mini futures using the cost-of-carry model.",
+          "source": "README.md"
+        },
+        {
+          "claim": "Developed a compiler construction project in C, featuring a lexer, parser, and driver with custom test cases.",
+          "source": "README.md"
+        }
+      ],
+      "updates": [],
+      "planned": [
+        "LLM-powered code history analysis with knowledge graphs",
+        "Quantitative finance research",
+        "Cloud security exploration",
+        "Graph database integration"
+      ]
+    },
+    {
+      "id": "vlm-grounding",
+      "repository_id": 1465390854,
+      "name": "VLM Grounding",
+      "description": "A phrase grounding model that uses a trainable cross-attention head on top of a frozen CLIP backbone to identify image regions described by natural language.",
+      "overview": "This project implements phrase grounding on the Flickr30k Entities dataset. It utilizes a frozen CLIP (ViT-B/32) vision-language model as a feature extractor, feeding into a custom cross-attention grounding head that maps natural language phrases to specific image bounding boxes.",
+      "features": [
+        "Trains a cross-attention grounding head on top of a frozen CLIP backbone",
+        "Supports multi-GPU training using PyTorch DistributedDataParallel (DDP)",
+        "Includes a precomputation script to cache CLIP embeddings for faster training",
+        "Provides an interactive Gradio web interface for inference",
+        "Implements multiple loss functions including cross-entropy, InfoNCE contrastive loss, and token entropy regularization",
+        "Supports ablation studies and zero-shot evaluation on RefCOCO+ datasets"
+      ],
+      "primary_category": "ai-llm",
+      "tags": [
+        "Computer Vision",
+        "Multimodal",
+        "Phrase Grounding",
+        "Cross-Attention"
+      ],
+      "tech_stack": [
+        "Python",
+        "PyTorch",
+        "CLIP",
+        "HuggingFace Transformers",
+        "Gradio",
+        "OpenCV"
+      ],
+      "repository_url": "https://github.com/codingfreshie/vlm-grounding",
+      "demo_url": null,
+      "image": null,
+      "status": "active",
+      "created_at": "2026-11-20",
+      "last_updated": "2026-11-20",
+      "last_analyzed_commit": "0833ece2a78069aead4d598624686c74ac67d4ff",
+      "confidence": 0.9,
+      "needs_review": false,
+      "evidence": [
+        {
+          "claim": "Trains a cross-attention grounding head on top of a frozen CLIP backbone",
+          "source": "models/grounding_model.py"
+        },
+        {
+          "claim": "Supports multi-GPU training using PyTorch DistributedDataParallel (DDP)",
+          "source": "train.py"
+        },
+        {
+          "claim": "Includes a precomputation script to cache CLIP embeddings for faster training",
+          "source": "precompute.py"
+        },
+        {
+          "claim": "Provides an interactive Gradio web interface for inference",
+          "source": "demo/app.py"
+        },
+        {
+          "claim": "Implements multiple loss functions including cross-entropy, InfoNCE contrastive loss, and token entropy regularization",
+          "source": "models/losses.py"
+        },
+        {
+          "claim": "Supports ablation studies and zero-shot evaluation on RefCOCO+ datasets",
+          "source": "ablate.py"
+        }
+      ],
+      "updates": [],
+      "development_status": "complete",
+      "planned": [
+        "Complete evaluation metrics for the Flickr30k Entities validation set"
+      ]
+    },
+    {
+      "id": "tell-me-what-to-check",
+      "repository_id": 1488361195,
+      "name": "Tell Me What to Check",
+      "description": "An interactive Streamlit web application designed to study human-AI trust calibration, verification behavior, and reliance on AI-generated answers through a 2x4 experimental design.",
+      "overview": "This project provides a platform for behavioral research into how different AI uncertainty cues—such as linguistic hedges, visual badges, and explicit caveats—influence user decision-making. The application guides participants through a series of trivia questions, logs their initial confidence, AI interaction, and final verification decisions to a remote Google Sheet for analysis.",
+      "features": [
+        "Implements a 2x4 within-subjects factorial design to test AI accuracy against four distinct warning signal conditions.",
+        "Provides an interactive quiz interface with trial randomization and progress tracking.",
+        "Logs trial-level telemetry and post-study survey data asynchronously to a Google Sheet via HTTP POST requests.",
+        "Supports user verification workflows where participants can check ground-truth snippets before finalizing their answers."
+      ],
+      "primary_category": "ai-llm",
+      "tags": [
+        "HCI",
+        "Behavioral Science",
+        "Human-AI Interaction",
+        "Telemetry"
+      ],
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "pandas"
+      ],
+      "repository_url": "https://github.com/codingfreshie/tell-me-what-to-check",
+      "demo_url": "https://tell-me-what-to-check.streamlit.app/",
+      "image": null,
+      "status": "active",
+      "created_at": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "last_analyzed_commit": "ff5c492aba108274e76f8f9e86412b3c38eb21aa",
+      "confidence": 0.9,
+      "needs_review": true,
+      "evidence": [
+        {
+          "claim": "Implements a 2x4 within-subjects factorial design to test AI accuracy against four distinct warning signal conditions.",
+          "source": "app.py"
+        },
+        {
+          "claim": "Provides an interactive quiz interface with trial randomization and progress tracking.",
+          "source": "app.py"
+        },
+        {
+          "claim": "Logs trial-level telemetry and post-study survey data asynchronously to a Google Sheet via HTTP POST requests.",
+          "source": "app.py"
+        },
+        {
+          "claim": "Supports user verification workflows where participants can check ground-truth snippets before finalizing their answers.",
+          "source": "app.py"
+        }
+      ],
+      "updates": [],
+      "development_status": "complete"
+    },
+    {
+      "id": "balloonpopvr",
+      "repository_id": 1497576003,
+      "name": "BalloonPopVR",
+      "description": "A VR balloon-popping game for Meta Quest featuring hand-tracking, controller-based interaction, and comprehensive telemetry logging.",
+      "overview": "BalloonPopVR is a Unity-based virtual reality application designed for Meta Quest headsets. It challenges users to pop red balloons while avoiding other colors, utilizing both hand-tracking pinch gestures and controller-based raycasting. The project includes a robust data collection system that logs head, hand, eye-gaze, and movement telemetry to CSV files for performance analysis.",
+      "features": [
+        "Implements hand-tracking pinch gestures to interact with and pop balloons.",
+        "Provides controller-based raycasting for balloon interaction and movement navigation.",
+        "Logs detailed telemetry including head position, eye-gaze, hand tracking, and movement data.",
+        "Exports session telemetry data to CSV files on the device's external storage.",
+        "Manages game state, scoring, and win/loss conditions with UI feedback.",
+        "Procedurally spawns balloons with randomized colors and positions using a fixed seed."
+      ],
+      "primary_category": "software-engineering",
+      "tags": [
+        "Virtual Reality",
+        "Unity",
+        "Telemetry",
+        "Game Development",
+        "Meta Quest"
+      ],
+      "tech_stack": [
+        "Unity",
+        "C#",
+        "Oculus SDK",
+        "TextMesh Pro",
+        "ShaderLab",
+        "HLSL"
+      ],
+      "repository_url": "https://github.com/codingfreshie/BalloonPopVR",
+      "demo_url": null,
+      "image": null,
+      "status": "active",
+      "created_at": "2026-12-15",
+      "last_updated": "2026-12-15",
+      "last_analyzed_commit": "60207ebac35c659ccf5e070b67d88afba7343fca",
+      "confidence": 0.8,
+      "needs_review": true,
+      "evidence": [
+        {
+          "claim": "Implements hand-tracking pinch gestures to interact with and pop balloons.",
+          "source": "Assets/PinchPopper.cs"
+        },
+        {
+          "claim": "Provides controller-based raycasting for balloon interaction and movement navigation.",
+          "source": "Assets/ControllerPopper.cs"
+        },
+        {
+          "claim": "Logs detailed telemetry including head position, eye-gaze, hand tracking, and movement data.",
+          "source": "Assets/TrackingManager.cs"
+        },
+        {
+          "claim": "Exports session telemetry data to CSV files on the device's external storage.",
+          "source": "Assets/DataExporter.cs"
+        },
+        {
+          "claim": "Manages game state, scoring, and win/loss conditions with UI feedback.",
+          "source": "Assets/GameManager.cs"
+        },
+        {
+          "claim": "Procedurally spawns balloons with randomized colors and positions using a fixed seed.",
+          "source": "Assets/BalloonSpawner.cs"
+        }
+      ],
+      "updates": [],
+      "development_status": "complete"
     }
   ]
 }
